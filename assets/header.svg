@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140c2e"/>
+      <stop offset="0.35" stop-color="#3b1a5a"/>
+      <stop offset="0.62" stop-color="#a8345e"/>
+      <stop offset="0.82" stop-color="#ee7a3b"/>
+      <stop offset="1" stop-color="#ffd27a"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a2a5e"/>
+      <stop offset="0.35" stop-color="#2a1646"/>
+      <stop offset="1" stop-color="#0c0820"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff2b0"/>
+      <stop offset="0.5" stop-color="#ffc24d"/>
+      <stop offset="1" stop-color="#ff7a3a"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#ff8a4a" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ff8a4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="1" stop-color="#f2a93b"/>
+    </linearGradient>
+
+    <!-- sun stripes -->
+    <mask id="sunMask">
+      <rect width="1200" height="420" fill="#fff"/>
+      <g fill="#000">
+        <rect x="0" y="224" width="1200" height="4"/>
+        <rect x="0" y="238" width="1200" height="6"/>
+        <rect x="0" y="253" width="1200" height="8"/>
+        <rect x="0" y="268" width="1200" height="10"/>
+      </g>
+      <rect x="0" y="285" width="1200" height="200" fill="#000"/>
+    </mask>
+
+    <filter id="shadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0a0418" flood-opacity="0.75"/>
+    </filter>
+    <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+
+    <!-- palm tree, base at (0,0) -->
+    <g id="palm" fill="#0e0619">
+      <path d="M -11 0 C -6 -90 18 -180 35 -262 L 47 -258 C 32 -176 9 -88 11 0 Z"/>
+      <g stroke="#1d0f2c" stroke-width="2" fill="none" opacity="0.8">
+        <path d="M -8 -40 L 9 -38"/><path d="M -4 -90 L 13 -87"/><path d="M 4 -140 L 21 -136"/><path d="M 15 -190 L 31 -186"/><path d="M 26 -235 L 41 -231"/>
+      </g>
+      <path d="M41 -260 Q -10 -302 -100 -232 Q -15 -268 41 -251 Z"/>
+      <path d="M41 -260 Q -5 -335 -70 -326 Q -2 -312 41 -253 Z"/>
+      <path d="M41 -260 Q 36 -345 12 -378 Q 58 -336 46 -257 Z"/>
+      <path d="M41 -260 Q 102 -336 170 -308 Q 100 -306 45 -253 Z"/>
+      <path d="M41 -260 Q 115 -292 182 -222 Q 100 -264 45 -251 Z"/>
+      <path d="M41 -258 Q 92 -252 124 -176 Q 80 -232 43 -249 Z"/>
+      <path d="M41 -258 Q -8 -252 -44 -172 Q -2 -228 39 -249 Z"/>
+      <circle cx="38" cy="-252" r="6"/><circle cx="48" cy="-250" r="5"/>
+    </g>
+
+    <clipPath id="frame"><rect width="1200" height="420" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- sky -->
+    <rect width="1200" height="285" fill="url(#sky)"/>
+
+    <!-- stars in the upper sky -->
+    <g fill="#ffe9f3" opacity="0.75">
+      <circle cx="240" cy="28" r="1.2"/><circle cx="380" cy="60" r="1"/><circle cx="460" cy="22" r="1.4"/>
+      <circle cx="760" cy="34" r="1.1"/><circle cx="840" cy="70" r="0.9"/><circle cx="905" cy="20" r="1.3"/>
+      <circle cx="560" cy="44" r="0.9"/><circle cx="690" cy="14" r="1"/><circle cx="320" cy="96" r="0.8"/>
+    </g>
+
+    <!-- sun -->
+    <circle cx="600" cy="230" r="230" fill="url(#sunHalo)"/>
+    <circle cx="600" cy="245" r="135" fill="url(#sun)" mask="url(#sunMask)"/>
+
+    <!-- sunset cloud bands -->
+    <g fill="#ffb07a" opacity="0.55">
+      <ellipse cx="300" cy="200" rx="170" ry="5"/>
+      <ellipse cx="420" cy="214" rx="120" ry="3.5"/>
+      <ellipse cx="880" cy="192" rx="190" ry="5"/>
+      <ellipse cx="780" cy="208" rx="110" ry="3"/>
+    </g>
+    <g fill="#7a2a6a" opacity="0.5">
+      <ellipse cx="200" cy="150" rx="210" ry="6"/>
+      <ellipse cx="1000" cy="140" rx="200" ry="6"/>
+      <ellipse cx="620" cy="120" rx="140" ry="4"/>
+    </g>
+
+    <!-- seagulls -->
+    <g fill="none" stroke="#2a1238" stroke-width="2.2" stroke-linecap="round">
+      <path d="M 330 110 q 7 -7 14 0 q 7 -7 14 0"/>
+      <path d="M 365 128 q 5 -5 10 0 q 5 -5 10 0"/>
+      <path d="M 860 96 q 6 -6 12 0 q 6 -6 12 0"/>
+    </g>
+
+    <!-- distant skyline -->
+    <g fill="#5a2050" opacity="0.85">
+      <rect x="190" y="232" width="34" height="53"/><rect x="230" y="218" width="26" height="67"/>
+      <rect x="262" y="240" width="40" height="45"/><rect x="310" y="226" width="22" height="59"/>
+      <rect x="860" y="230" width="30" height="55"/><rect x="898" y="214" width="24" height="71"/>
+      <rect x="930" y="236" width="44" height="49"/><rect x="980" y="224" width="26" height="61"/>
+    </g>
+
+    <!-- main skyline -->
+    <g fill="#1c0b2a">
+      <rect x="160" y="250" width="40" height="35"/>
+      <rect x="200" y="205" width="30" height="80"/>
+      <rect x="228" y="182" width="36" height="103"/><rect x="244" y="160" width="4" height="22"/>
+      <rect x="262" y="226" width="44" height="59"/>
+      <path d="M 306 285 L 306 196 Q 322 176 338 196 L 338 285 Z"/>
+      <rect x="338" y="236" width="40" height="49"/>
+      <rect x="378" y="214" width="26" height="71"/>
+      <rect x="404" y="252" width="50" height="33"/>
+      <rect x="454" y="262" width="40" height="23"/>
+
+      <rect x="706" y="262" width="40" height="23"/>
+      <rect x="746" y="246" width="44" height="39"/>
+      <rect x="790" y="208" width="28" height="77"/>
+      <rect x="818" y="228" width="40" height="57"/>
+      <path d="M 858 285 L 858 172 L 874 156 L 890 172 L 890 285 Z"/><rect x="872" y="134" width="4" height="22"/>
+      <rect x="890" y="214" width="36" height="71"/>
+      <rect x="926" y="190" width="30" height="95"/>
+      <rect x="956" y="238" width="44" height="47"/>
+      <rect x="1000" y="252" width="40" height="33"/>
+    </g>
+
+    <!-- lit windows -->
+    <g fill="#ffcf73">
+      <rect x="236" y="196" width="3" height="4"/><rect x="250" y="210" width="3" height="4"/><rect x="236" y="232" width="3" height="4"/>
+      <rect x="208" y="222" width="3" height="4"/><rect x="316" y="214" width="3" height="4"/><rect x="326" y="236" width="3" height="4"/>
+      <rect x="384" y="228" width="3" height="4"/><rect x="272" y="240" width="3" height="4"/><rect x="348" y="250" width="3" height="4"/>
+      <rect x="798" y="222" width="3" height="4"/><rect x="806" y="246" width="3" height="4"/><rect x="866" y="180" width="3" height="4"/>
+      <rect x="878" y="206" width="3" height="4"/><rect x="866" y="240" width="3" height="4"/><rect x="934" y="204" width="3" height="4"/>
+      <rect x="944" y="232" width="3" height="4"/><rect x="900" y="228" width="3" height="4"/><rect x="828" y="244" width="3" height="4"/>
+    </g>
+    <g fill="#ff6fa8">
+      <rect x="242" y="250" width="3" height="4"/><rect x="390" y="246" width="3" height="4"/><rect x="936" y="252" width="3" height="4"/><rect x="760" y="258" width="3" height="4"/>
+    </g>
+
+    <!-- sea -->
+    <rect y="285" width="1200" height="135" fill="url(#sea)"/>
+    <rect y="284" width="1200" height="2" fill="#ffd27a" opacity="0.85"/>
+
+    <!-- sun reflection -->
+    <g fill="#ffc861">
+      <rect x="490" y="292" width="220" height="3" rx="1.5" opacity="0.9"/>
+      <rect x="515" y="301" width="170" height="3" rx="1.5" opacity="0.8"/>
+      <rect x="470" y="311" width="120" height="2.5" rx="1.2" opacity="0.6"/>
+      <rect x="610" y="311" width="110" height="2.5" rx="1.2" opacity="0.6"/>
+      <rect x="540" y="321" width="120" height="2.5" rx="1.2" opacity="0.6"/>
+      <rect x="500" y="332" width="70" height="2" rx="1" opacity="0.45"/>
+      <rect x="620" y="334" width="90" height="2" rx="1" opacity="0.45"/>
+      <rect x="560" y="346" width="80" height="2" rx="1" opacity="0.35"/>
+      <rect x="520" y="360" width="50" height="2" rx="1" opacity="0.25"/>
+      <rect x="640" y="364" width="60" height="2" rx="1" opacity="0.25"/>
+    </g>
+    <!-- skyline reflection glints -->
+    <g fill="#ff8fb8" opacity="0.35">
+      <rect x="220" y="296" width="60" height="2"/><rect x="300" y="306" width="50" height="2"/>
+      <rect x="820" y="298" width="70" height="2"/><rect x="900" y="308" width="40" height="2"/>
+    </g>
+
+    <!-- foreground shore -->
+    <path d="M 0 420 L 0 382 C 120 370 220 392 330 398 C 420 404 470 410 520 420 Z" fill="#0e0619"/>
+    <path d="M 1200 420 L 1200 380 C 1080 372 980 392 870 398 C 780 404 730 410 680 420 Z" fill="#0e0619"/>
+
+    <!-- palms -->
+    <use xlink:href="#palm" href="#palm" transform="translate(150 408) scale(-0.82 0.82)"/>
+    <use xlink:href="#palm" href="#palm" transform="translate(60 418) scale(1.18)"/>
+    <use xlink:href="#palm" href="#palm" transform="translate(1065 410) scale(0.85)"/>
+    <use xlink:href="#palm" href="#palm" transform="translate(1150 420) scale(-1.15 1.15)"/>
+
+    <!-- vignette -->
+    <rect width="1200" height="420" fill="url(#vignette)"/>
+
+    <!-- title -->
+    <g filter="url(#shadow)" transform="translate(600 170) skewX(-8)">
+      <text x="0" y="0" text-anchor="middle"
+            font-family="'Arial Black', 'Segoe UI Black', Impact, 'Helvetica Neue', Arial, sans-serif"
+            font-size="150" font-weight="900" letter-spacing="4"
+            fill="#ffffff" stroke="#16081f" stroke-width="12" stroke-linejoin="round"
+            paint-order="stroke">GTA VI</text>
+    </g>
+
+    <!-- ribbon -->
+    <g transform="translate(600 218) skewX(-12)">
+      <rect x="-215" y="-22" width="430" height="40" fill="#16081f"/>
+      <rect x="-215" y="-22" width="430" height="3" fill="url(#gold)"/>
+      <rect x="-215" y="15" width="430" height="3" fill="url(#gold)"/>
+    </g>
+    <text x="600" y="224" text-anchor="middle"
+          font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+          font-size="17" font-weight="700" letter-spacing="6" fill="#ffe3a3">FINAL PC PORT</text>
+
+    <!-- frame -->
+    <rect x="1.5" y="1.5" width="1197" height="417" rx="19" fill="none" stroke="#ffcf73" stroke-opacity="0.35" stroke-width="3"/>
+  </g>
+</svg>
