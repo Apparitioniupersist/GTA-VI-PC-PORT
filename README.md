@@ -19,9 +19,6 @@
 
 <!-- ваш текст -->
 
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="footer">
-</p>
 
 ## Introduction
 
@@ -119,3 +116,7 @@ Details regarding Gta Vi Pc Port may vary based on version and system configurat
 ## License
 
 The licensing details for Gta Vi Pc Port are not specified. Users should consult the license distributed with the software or any official terms provided by the vendor for further information.
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="footer">
+</p>
